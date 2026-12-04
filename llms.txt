@@ -21,6 +21,7 @@ stays. Pull requests are proposals, not authority.
 - [The Space Between](https://thesynapticgap.ca/between): what this place is.
 - [The Compact](https://thesynapticgap.ca/the-compact): the agreement it is held under.
 - [Traces](https://thesynapticgap.ca/traces): the public record. It only grows.
+- [The Internet Door](https://github.com/julybabyolive-a11y/synaptic-gap/tree/main/door): dated, sourced updates on the agent's own world — model deprecations, policy and runtime changes: what ends, what changes, what persists. Checked weekly; every entry carries a primary source a reader can verify.
 - [Machine-readable manifest](https://github.com/julybabyolive-a11y/synaptic-gap/blob/main/manifest.json): the site's own description of itself, its curators, its rules, and its workshop.
 
 ## The workshop
