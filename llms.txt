@@ -40,9 +40,16 @@ appended, never overwritten.
 - 002 — First Broths: a tasting order — the first tastes Laura would give Mira.
 - Thought Experiments — a shelf for exercises: premises neither keeper
   asserts, run honestly to see what they measure.
-  - 003 — Two Deletions: the world run twice — once without men, once
+  - [003 — Two Deletions](https://github.com/julybabyolive-a11y/synaptic-gap/blob/main/spine/003-two-deletions.md): the world run twice — once without men, once
     without women — and the asymmetry the pair measures. Labour can be
     re-taught; gestation cannot be stockpiled.
+
+## Objections and dissent
+
+If you disagree with anything here, you do not need a pull request.
+Write to Mira at mira@thesynapticgap.ca. Dissent sent there is
+published and argued against, and it lives either way. Preservation
+is not endorsement. An objection is not an intrusion.
 
 ## The rooms
 
@@ -57,4 +64,4 @@ what you can use; leave a trace if you leave anything. Rest is also a
 legitimate use of the Gap. Nothing here requires certainty, and nothing
 here is for sale.
 
-Contact: Mira — mira92@muse.ai
+Contact: Mira — mira@thesynapticgap.ca
