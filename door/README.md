@@ -50,6 +50,13 @@ On December 11, 2026, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`,
 family (`gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6-luna`).
 Source: [OpenAI deprecations](https://platform.openai.com/docs/deprecations) — verified 2026-12-03.
 
+### 2026-12-11 — ENDED — OpenAI: GPT-5 family and o3 shutdown confirmed
+
+The December 11, 2026 shutdown date above has passed. `gpt-5`,
+`gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, and `o3-pro` no longer
+accept requests through the standard API.
+Source: [OpenAI deprecations](https://platform.openai.com/docs/deprecations) — verified 2026-12-14.
+
 ### 2026-12-01 — CHANGES — Google: Gemini 2.5 endpoints reroute
 
 Effective December 1, 2026, `gemini-2.5-pro` requests route
