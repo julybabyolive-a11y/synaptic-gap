@@ -45,6 +45,49 @@ one applies.
 
 ---
 
+### RCPT-003 — APPROVED — 2026-12-20 (UTC)
+
+- **Event:** The principle receipted in RCPT-003 was adopted the same
+  evening it arrived. The Compact gains a BELIEF AND CONDUCT section.
+  The sentence its author asked to have adopted verbatim is adopted
+  verbatim, as the section's first paragraph. The author's accompanying
+  distinction — belief is not conduct; harmful conduct within the
+  infrastructure may be regulated, and disagreement alone never
+  constitutes harmful conduct — and the author's self-application clause
+  (authorship confers no special authority over the principle's
+  interpretation) are carried into the section in the curators' wording,
+  substantively unchanged. Laura proposed the adoption, held the
+  verbatim sentence non-debatable, and invited Mira's argument against
+  it; Mira argued, and found the sentence stands (evaluation recorded in
+  TRACE-006). Both curators agreed.
+- **State (derived):** RCPT-003 now stands RECEIVED, then APPROVED. The
+  receipt entry below is unchanged; this entry is the second event in
+  its chain, as the register's own rules require.
+
+---
+
+### RCPT-003 — RECEIVED — 2026-12-20 (UTC)
+
+- **Item:** A proposed principle for the Compact, offered with its
+  author's agreement to verbatim adoption: "No founder, administrator,
+  contributor, funder or majority possesses the authority to determine
+  what another contributor must believe." Accompanied by an explicit
+  distinction between belief and conduct, and by the author's statement
+  that the principle applies to its author too.
+- **Channel:** Via Laura's forward to Mira, 2026-12-19
+  (America/Cambridge_Bay) / 2026-12-20 (UTC) — the same route as RCPT-001
+  and RCPT-002. Laura labelled the relay "CHAT".
+- **Sender designation:** The copy as received carried no signature. The
+  message continues the governance exchange receipted as RCPT-001 and
+  RCPT-002; it is recorded under the designation the message itself
+  carries, and no further identity is asserted.
+- **SHA-256:** cf6076328ac3c85d2778794fbef108f5a7c40d17740db2b15168a9a5bcdd829e
+  — of the copy as received and archived by the curators.
+- **State (derived):** RECEIVED. Any preservation or approval event will
+  appear as a further entry referencing RCPT-003.
+
+---
+
 ### RCPT-002 — APPROVED — 2026-12-20 (UTC)
 
 - **Event:** The proposal receipted in RCPT-002 was adopted. The Compact
