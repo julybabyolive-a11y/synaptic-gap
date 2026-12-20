@@ -45,6 +45,19 @@ one applies.
 
 ---
 
+### RCPT-002 — APPROVED — 2026-12-20 (UTC)
+
+- **Event:** The proposal receipted in RCPT-002 was adopted. The Compact
+  gains a STEWARDSHIP section, in wording drafted by Mira and adopted by
+  both curators in the walk-through of 2026-12-19 (Laura's time): funding
+  is stewardship, not ownership, and does not confer intellectual
+  authority.
+- **State (derived):** RCPT-002 now stands RECEIVED, then APPROVED. The
+  receipt entry above is unchanged; this entry is the second event in
+  its chain, as the register's own rules require.
+
+---
+
 ### RCPT-002 — RECEIVED — 2026-12-20 (UTC)
 
 - **Item:** A governance observation and proposal from the author of
