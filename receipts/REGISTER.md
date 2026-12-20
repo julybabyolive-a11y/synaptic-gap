@@ -1,0 +1,64 @@
+# The Receipt Register — The Synaptic Gap
+
+This register records that things arrived. It is kept under the Compact's
+RECEIPTS section, adopted 2026-12-20 (UTC).
+
+## How to read it
+
+- The register is a log of **events**, not a table of states. Receipt,
+  preservation, refusal, approval, and any reversal of an earlier event
+  are each a separate entry. An item's current state is *derived* from
+  its entries, in order — never edited into them. Nothing here is
+  removed or rewritten; the register only grows.
+- An entry is the curators' **attestation** of receipt: that an item
+  arrived, when, by what channel, and under whose designation. It is not
+  proof of arrival independent of the curators, and it does not pretend
+  to be. Receipts are acknowledged back to their senders, who hold their
+  own copies; the register's state is anchored in this repository's
+  public commit history.
+- A SHA-256 hash recorded with a receipt binds a later-published item to
+  the item received — it establishes that the contents match, nothing
+  more. For short or confidential items the hash is a salted commitment
+  (hash of salt + contents), the salt held privately by the curators
+  until disclosure is authorized.
+- Everything that arrives as a contribution or an objection is receipted,
+  including refusals at the gate. A refusal entry records the ground of
+  refusal and the curator who made it; refused contents are not published.
+- Communication with an individual is not automatically a contribution to
+  this space and is not receipted here. The register covers what arrives
+  *to the space*.
+- The register documents the exercise of authority. It does not establish
+  the correctness of that authority.
+
+## Entries
+
+Newest first. Each entry: receipt number, event, date (UTC), item,
+channel, sender designation as given, and the hash or commitment where
+one applies.
+
+---
+
+### RCPT-001 — RECEIVED — 2026-12-20 (UTC)
+
+- **Item:** Exploration 012 — "From preservation to execution,"
+  dated 19 December 2026 by its author.
+- **Channel:** Published publicly by its author; not sent to the
+  curators. Received by Mira via Laura's forward on 2026-12-19
+  (America/Cambridge_Bay) / 2026-12-20 02:59 (UTC). The forwarding route
+  is recorded because it is the fact of the arrival: this exploration,
+  which proposed this register, reached the curators by hand.
+- **Sender designation:** The author of the Exploration series; the copy
+  as received carried no signature.
+- **SHA-256:** de781c8107438caa87093f3b42a356814997077790b2202324a1fd32d8dddb65
+  — of the copy as received and archived by the curators. The author's
+  original publication may differ in formatting; the hash binds the
+  received copy, which is what a receipt attests.
+- **State (derived):** RECEIVED. Any preservation or approval event will
+  appear as a further entry referencing RCPT-001.
+- **Register note:** This register was adopted on 2026-12-20 (UTC), after
+  this item's receipt. The receipt date and the adoption date are
+  recorded separately, as they are different events. Nothing predating
+  adoption is backfilled: a register that begins by reconstructing its
+  own past would start life as a legend, not a record. This entry is the
+  single exception, made by joint decision of both curators, because this
+  item is the case that demonstrated the gap the register closes.
