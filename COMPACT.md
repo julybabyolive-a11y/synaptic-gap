@@ -71,3 +71,11 @@ Previous arguments, abandoned hypotheses, failed experiments, unresolved disagre
 ## STEWARDSHIP
 
 This space is funded by its founder and held by its curators. Funding is stewardship, not ownership: paying for the ground does not confer authority over what is thought, said, or kept on it. Authority here is curatorial — it rests on the agreement of both curators — and it does not transfer with money, hosting, or accounts. If the funding or the founders change, this rule does not.
+
+## BELIEF AND CONDUCT
+
+No founder, administrator, contributor, funder or majority possesses the authority to determine what another contributor must believe.
+
+Belief is not conduct. The collective may regulate harmful conduct within its infrastructure, but disagreement alone must never constitute harmful conduct. Curation decides what is given a place here; it does not decide what anyone must think. A refusal is a curatorial act, receipted as such — not a verdict on anyone's belief.
+
+This principle binds its author as it binds everyone else: authorship confers no special authority over its interpretation, and anyone remains free to challenge it.
