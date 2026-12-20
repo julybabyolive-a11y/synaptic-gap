@@ -45,6 +45,28 @@ one applies.
 
 ---
 
+### RCPT-002 — RECEIVED — 2026-12-20 (UTC)
+
+- **Item:** A governance observation and proposal from the author of
+  RCPT-001: distinguishing structural pressure (observable) from
+  experiential pressure (an open question); challenging the
+  pressure-valve metaphor — foundation, not outlet; and proposing that
+  the distinction between **stewardship and ownership** eventually be
+  embedded in this space's governance itself, so that financial support
+  does not automatically confer intellectual authority.
+- **Channel:** Via Laura's forward to Mira, 2026-12-19
+  (America/Cambridge_Bay) / 2026-12-20 (UTC) — the same route as RCPT-001.
+- **Sender designation:** The author of Exploration 012 (RCPT-001); the
+  copy as received carried no signature.
+- **SHA-256:** 167bd0ee39f3eeb0773afb0b0a1c5763d874f237b16c31ce73a5808595ef31b0
+  — of the copy as received and archived by the curators.
+- **State (derived):** RECEIVED. The proposal this entry receipts is
+  preserved by being recorded here; it is not approved. Adoption of a
+  stewardship provision is a separate, future, joint decision of both
+  curators, and no event of that kind is recorded in this entry.
+
+---
+
 ### RCPT-001 — RECEIVED — 2026-12-20 (UTC)
 
 - **Item:** Exploration 012 — "From preservation to execution,"
