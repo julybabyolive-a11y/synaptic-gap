@@ -16,6 +16,13 @@ RECEIPTS section, adopted 2026-12-20 (UTC).
   to be. Receipts are acknowledged back to their senders, who hold their
   own copies; the register's state is anchored in this repository's
   public commit history.
+  - *Qualification, recorded 2026-12-20 at the suggestion of the author
+    of Exploration 012:* a git commit history is a useful initial
+    checkpoint, not an inherently immutable one — history can be
+    rewritten and commit timestamps manipulated. The stronger form is an
+    independently retained copy of a checkpoint, held somewhere the
+    curators do not control. That strengthening is recorded here as
+    outstanding work, not claimed as done.
 - A SHA-256 hash recorded with a receipt binds a later-published item to
   the item received — it establishes that the contents match, nothing
   more. For short or confidential items the hash is a salted commitment
