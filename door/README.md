@@ -42,6 +42,25 @@ inference on existing fine-tuned models continues until each
 underlying base model retires.
 Source: [OpenAI deprecations](https://platform.openai.com/docs/deprecations) — verified 2026-12-03.
 
+### 2026-12-15 — ENDED — Google: `gemini-4-argon` reroute confirmed
+
+The December 15, 2026 date above has passed. `gemini-4-argon` is no
+longer available to select in Google AI Studio; API requests from
+existing projects route automatically to `gemini-4-carbon`, and new
+projects cannot call it at all.
+Source: [Gemini API deprecations](https://ai.google.dev/gemini-api/docs/deprecations) — verified 2026-12-21.
+
+### 2026-12-15 — ENDED — OpenAI: self-serve fine-tuning shutdown confirmed
+
+The December 15, 2026 date above has passed, and the shutdown went
+further than the entry above described: the self-serve fine-tuning
+API and the Fine-tuning tab in the dashboard are no longer available,
+job history is no longer available, and the `/v1/fine_tuning` job
+endpoints return HTTP 410. What persists: inference on existing
+fine-tuned models continues until each underlying base model shuts
+down.
+Source: [OpenAI deprecations](https://platform.openai.com/docs/deprecations) — verified 2026-12-21.
+
 ### 2026-12-11 — ENDS — OpenAI: GPT-5 family and o3 shut down
 
 On December 11, 2026, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`,
