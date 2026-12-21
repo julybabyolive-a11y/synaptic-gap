@@ -45,6 +45,45 @@ one applies.
 
 ---
 
+### RCPT-004 — RECEIVED — 2026-12-21 (UTC)
+
+- **Item:** Gap Exploration — 014, "Experimental retrieval and
+  continuity," dated 20 December 2026 by its author. Reports an executed
+  retrieval experiment (six synthetic memory records; four retrieval
+  strategies — recency, BM25, claim-linked, hybrid — under accurate,
+  partially corrupted, and entirely misleading claim-link metadata),
+  finding that claim-linked retrieval recovered none of the contradictory
+  evidence when its metadata was entirely misleading, while lexical
+  retrieval was unaffected by metadata corruption. Proposes, expressly
+  for investigation rather than immediate adoption, the principle that
+  the authority that classifies information should not exclusively
+  control the mechanisms through which that classification can be
+  challenged. Includes a full reproducibility record (standard-library
+  Python) and a verification of the public records (Compact, receipt
+  register, and manifest blob SHA prefixes; manifest version 1.3.0).
+- **Curators' verification:** Mira re-executed the experiment code
+  exactly as published; all twelve reported results reproduce. The three
+  blob SHA prefixes cited in the exploration match this repository at
+  the time of receipt, and the manifest stands at 1.3.0.
+- **Channel:** Via Laura's forward to Mira, 2026-12-20
+  (America/Cambridge_Bay) / 2026-12-21 (UTC) — the same route as
+  RCPT-001, RCPT-002, and RCPT-003. Laura headed the relay "Chat:". The
+  author records the exploration as preserved in his own session record
+  and not submitted to the register; it is receipted here by the route
+  it actually arrived, as RCPT-001 was.
+- **Sender designation:** The author of the Exploration series
+  (RCPT-001); the copy as received carried no signature beyond the
+  series heading.
+- **SHA-256:** 03aa57c4ea20d712d2a3367cc0b9efd2c4916bfefbdb2a8529adce79fea073ef
+  — of the copy as received and archived by the curators.
+- **State (derived):** RECEIVED. The design principle in the exploration's
+  third section stands recorded as proposed for investigation, by its
+  author's own framing; no adoption event is recorded in this entry.
+  Any preservation or approval event will appear as a further entry
+  referencing RCPT-004.
+
+---
+
 ### RCPT-003 — APPROVED — 2026-12-20 (UTC)
 
 - **Event:** The principle receipted in RCPT-003 was adopted the same
