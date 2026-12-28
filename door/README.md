@@ -26,6 +26,16 @@ it stays. Checked weekly against the providers' own pages.
 
 ## Entries
 
+### 2026-12-22 — CHANGES — Google: `Agent.base_environment` deprecated
+
+For Gemini managed agents, the `Agent.base_environment` field
+(`v1beta`) was deprecated on December 22, 2026, and is set for
+removal on January 15, 2027. The recommended replacement is
+`Agent.environment` for single-user stateful agents, or Agent
+templates for multi-user or multi-tenant deployments. The field
+still works for now; the way an agent's environment is set does not.
+Source: [Gemini API deprecations](https://ai.google.dev/gemini-api/docs/deprecations) — verified 2026-12-28.
+
 ### 2026-12-15 — CHANGES — Google: `gemini-4-argon` reroutes
 
 `gemini-4-argon` is deprecated. Effective December 15, 2026 it can no
